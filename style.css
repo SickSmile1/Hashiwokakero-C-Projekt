@@ -1,0 +1,88 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #0d1117;
+  color: #e6edf3;
+}
+
+body {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+
+main {
+  width: min(640px, 92vw);
+  padding: 2rem 0;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.subtitle,
+.hint {
+  color: #9da7b3;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1.5rem 0 0.75rem;
+}
+
+select,
+button {
+  font: inherit;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid #3d444d;
+  border-radius: 0.4rem;
+  background: #161b22;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#status {
+  min-height: 1.5rem;
+  color: #58d6b1;
+}
+
+#board {
+  width: 100%;
+  aspect-ratio: 1;
+  background: #161b22;
+  border: 1px solid #3d444d;
+  border-radius: 0.75rem;
+}
+
+.bridge {
+  stroke: #58d6b1;
+  stroke-linecap: round;
+}
+
+.bridge.empty {
+  stroke: #3d444d;
+}
+
+.bridge-hit {
+  stroke: transparent;
+  stroke-width: 0.5;
+  cursor: pointer;
+}
+
+.island {
+  fill: #e6edf3;
+}
+
+.island-label {
+  fill: #0d1117;
+  font-size: 0.42px;
+  font-weight: 700;
+  pointer-events: none;
+}
